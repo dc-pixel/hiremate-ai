@@ -6,7 +6,7 @@
     "dev": "tsx watch src/server.ts",
     "build": "tsc",
     "lint": "tsc --noEmit",
-    "test": "tsc --noEmit"
+    "test": "tsx --test src/auth/schemas.test.ts"
   },
   "dependencies": {
     "@hiremate/database": "workspace:*",
